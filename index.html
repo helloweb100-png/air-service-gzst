@@ -43,7 +43,7 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
   "email": "airservice.gzst@gmail.com",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Puente Viesgo 2725",
+    "streetAddress": "Puente Viesgo #2725, Col. Stanza Cantabria",
     "addressLocality": "Culiacán Rosales",
     "addressRegion": "Sinaloa",
     "postalCode": "80301",
@@ -98,6 +98,7 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
     </a>
     <nav class="nav" aria-label="Principal">
       <a href="#servicios">Servicios</a>
+      <a href="#trabajos">Trabajos</a>
       <a href="#sectores">Sectores</a>
       <a href="#proceso">Proceso</a>
       <a href="#opiniones">Opiniones</a>
@@ -113,6 +114,7 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
   <div class="menu__blades" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <nav class="menu__nav" aria-label="Menú móvil">
     <a href="#servicios">Servicios</a>
+    <a href="#trabajos">Trabajos</a>
     <a href="#sectores">Sectores</a>
     <a href="#proceso">Proceso</a>
     <a href="#opiniones">Opiniones</a>
@@ -180,7 +182,7 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
       </div>
 
       <div class="hero__text" id="heroText">
-        <p class="chip"><i class="chip__dot"></i>Culiacán, Sinaloa · Aire acondicionado y minisplit</p>
+        <p class="chip"><i class="chip__dot"></i><span>Puente Viesgo #2725, Col. Stanza Cantabria · Culiacán, Sinaloa</span></p>
         <h1 id="h1" class="h1"><span class="hot">Calor</span> afuera.<br><span class="cold">Confort</span> adentro.</h1>
         <p class="hero__sub">Vendemos, instalamos y damos mantenimiento a tu minisplit y aire acondicionado para casas, negocios y empresas de Culiacán. Para que tu espacio se sienta como debe: fresco, estable y sin sorpresas.</p>
         <div class="hero__ctas">
@@ -356,10 +358,78 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
   </div>
 </section>
 
+<!-- ============ TRABAJOS REALES (videos y galería) ============ -->
+<section class="work" id="trabajos" aria-labelledby="t-work">
+  <div class="work__aura work__aura--a" aria-hidden="true"></div>
+  <div class="work__aura work__aura--b" aria-hidden="true"></div>
+  <div class="container work__in">
+    <p class="label label--dark" data-reveal><span>04</span> · Trabajos reales</p>
+    <h2 id="t-work" class="h2 h2--light" data-reveal>Nuestro trabajo, sin filtros.</h2>
+    <p class="lead" data-reveal>Fotos y videos reales de instalaciones, mantenimientos y equipos que hemos atendido. Aquí no hay imágenes de catálogo.</p>
+
+    <div class="reel" data-reveal>
+      <figure class="vid" data-video>
+        <div class="vid__frame">
+          <video class="vid__el" preload="none" playsinline width="848" height="478" poster="assets/video/recorrido-instalaciones-casa.jpg" aria-label="Video: recorrido por minisplits instalados en una casa">
+            <source src="assets/video/recorrido-instalaciones-casa.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+          <button class="vid__play" type="button" aria-label="Reproducir video: recorrido por minisplits instalados en una casa">
+            <span class="vid__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg></span>
+            <span class="vid__dur" aria-hidden="true">1:35</span>
+          </button>
+        </div>
+        <figcaption><b>Recorrido: minisplits instalados en una casa</b><span>Un paseo por los equipos ya instalados · con música</span></figcaption>
+      </figure>
+      <figure class="vid" data-video>
+        <div class="vid__frame">
+          <video class="vid__el" preload="none" playsinline width="848" height="478" poster="assets/video/recorrido-instalaciones-obra.jpg" aria-label="Video: recorrido por más equipos minisplit instalados">
+            <source src="assets/video/recorrido-instalaciones-obra.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+          <button class="vid__play" type="button" aria-label="Reproducir video: recorrido por más equipos minisplit instalados">
+            <span class="vid__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg></span>
+            <span class="vid__dur" aria-hidden="true">1:28</span>
+          </button>
+        </div>
+        <figcaption><b>Recorrido: más equipos instalados</b><span>Minisplits instalados en espacios nuevos · con música</span></figcaption>
+      </figure>
+    </div>
+
+    <ul class="gal" id="gal" data-reveal>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/equipo-tecnico-en-azotea.jpg" data-cap="Nuestro equipo · Técnicos trabajando en una unidad exterior de azotea"><img src="assets/img/trabajos/equipo-tecnico-en-azotea-mini.jpg" alt="Tres técnicos con uniforme azul trabajando en una unidad exterior de aire acondicionado sobre una azotea" width="800" height="1067" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Nuestro equipo</small><span class="gal__t">Técnicos trabajando en una unidad exterior de azotea</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/minisplit-instalado-habitacion.jpg" data-cap="Instalación · Minisplit instalado en una habitación"><img src="assets/img/trabajos/minisplit-instalado-habitacion-mini.jpg" alt="Minisplit instalado en la pared de una habitación, con dos escaleras de aluminio y una ventana al fondo" width="800" height="594" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Instalación</small><span class="gal__t">Minisplit instalado en una habitación</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/unidades-de-servicio-air-service-gzst.jpg" data-cap="Servicio · Nuestras camionetas con escalera y herramienta"><img src="assets/img/trabajos/unidades-de-servicio-air-service-gzst-mini.jpg" alt="Dos camionetas blancas con el logo de AIR SERVICE GZST estacionadas en la calle, con escalera y herramienta en la caja" width="800" height="382" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Servicio</small><span class="gal__t">Nuestras camionetas con escalera y herramienta</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/minisplit-con-deflector-de-aire.jpg" data-cap="Instalación · Minisplit con deflector de aire"><img src="assets/img/trabajos/minisplit-con-deflector-de-aire-mini.jpg" alt="Minisplit instalado en lo alto de una pared de paneles oscuros, con un deflector de aire transparente" width="800" height="1067" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Instalación</small><span class="gal__t">Minisplit con deflector de aire</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/minisplit-instalado-sala.jpg" data-cap="Instalación · Minisplit instalado en una sala"><img src="assets/img/trabajos/minisplit-instalado-sala-mini.jpg" alt="Sala con un minisplit blanco en la pared, sillones de colores y una escalera de aluminio" width="800" height="600" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Instalación</small><span class="gal__t">Minisplit instalado en una sala</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/minisplit-instalado-bano.jpg" data-cap="Instalación · Minisplit en un baño"><img src="assets/img/trabajos/minisplit-instalado-bano-mini.jpg" alt="Minisplit encendido instalado sobre el lavabo de un baño con muros de piedra" width="800" height="1067" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Instalación</small><span class="gal__t">Minisplit en un baño</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/mantenimiento-unidades-y-filtros.jpg" data-cap="Mantenimiento · Unidades y filtros en limpieza"><img src="assets/img/trabajos/mantenimiento-unidades-y-filtros.jpg" alt="Tres unidades interiores de minisplit fuera de la pared, con sus filtros apoyados sobre grava para limpiarlos" width="880" height="712" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Mantenimiento</small><span class="gal__t">Unidades y filtros en limpieza</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/fachada-oficina-air-service-gzst.jpg" data-cap="Oficina · Fachada de AIR SERVICE GZST al atardecer"><img src="assets/img/trabajos/fachada-oficina-air-service-gzst-mini.jpg" alt="Fachada de la oficina de AIR SERVICE GZST al atardecer, con el letrero iluminado y una palmera en la entrada" width="800" height="992" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Oficina</small><span class="gal__t">Fachada de nuestra oficina</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/mantenimiento-unidad-interior-abierta.jpg" data-cap="Mantenimiento · Unidad interior abierta para su limpieza"><img src="assets/img/trabajos/mantenimiento-unidad-interior-abierta.jpg" alt="Unidad interior de minisplit abierta en la pared de una cocina, con la carcasa retirada y una escalera al frente" width="948" height="1080" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Mantenimiento</small><span class="gal__t">Unidad interior abierta para su limpieza</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/minisplit-instalado-pared-escalera.jpg" data-cap="Instalación · Minisplit instalado en pared"><img src="assets/img/trabajos/minisplit-instalado-pared-escalera-mini.jpg" alt="Minisplit blanco instalado en lo alto de una pared, con una escalera roja de aluminio debajo" width="800" height="600" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Instalación</small><span class="gal__t">Minisplit instalado en pared</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/equipos-minisplit-listos-para-instalar.jpg" data-cap="Equipos · Equipos minisplit listos para instalar"><img src="assets/img/trabajos/equipos-minisplit-listos-para-instalar-mini.jpg" alt="Cajas de equipos minisplit apiladas bajo una escalera de vidrio, listas para instalarse" width="675" height="1200" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Equipos</small><span class="gal__t">Equipos minisplit listos para instalar</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/instalacion-minisplit-techo-alto.jpg" data-cap="Instalación · Instalación en un espacio de doble altura"><img src="assets/img/trabajos/instalacion-minisplit-techo-alto.jpg" alt="Escalera extensible apoyada hacia un minisplit instalado en lo alto de una sala de doble altura con un candil circular" width="720" height="951" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Instalación</small><span class="gal__t">Instalación en un espacio de doble altura</span></span></button></li>
+      <li class="gal__item"><button class="gal__btn" type="button" aria-haspopup="dialog" data-full="assets/img/trabajos/unidad-exterior-en-azotea.jpg" data-cap="Instalación · Unidad exterior en azotea con tubería aislada"><img src="assets/img/trabajos/unidad-exterior-en-azotea-mini.jpg" alt="Unidad exterior de aire acondicionado sobre una azotea, con la tubería aislada recorriendo la cubierta y un técnico con sombrero al fondo" width="800" height="552" loading="lazy" decoding="async"><span class="gal__cap" aria-hidden="true"><small>Instalación</small><span class="gal__t">Unidad exterior en azotea con tubería aislada</span></span></button></li>
+    </ul>
+
+    <div class="work__cta" data-reveal>
+      <p>¿Quieres un resultado así en tu casa o negocio?</p>
+      <a class="btn btn--primary btn--lg magnetic" href="#contacto" data-wa data-wa-msg="Hola, vi sus trabajos en la página y quiero una cotización para mi equipo de aire acondicionado / minisplit.">Quiero mi cotización</a>
+    </div>
+  </div>
+</section>
+
+<div class="wave wave--down" aria-hidden="true">
+  <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+    <path class="wave__b" d="M0 60 Q 180 10 360 60 T 720 60 T 1080 60 T 1440 60 T 1800 60 T 2160 60 T 2520 60 T 2880 60 V120 H0Z"/>
+    <path class="wave__a" d="M0 80 Q 240 30 480 80 T 960 80 T 1440 80 T 1920 80 T 2400 80 T 2880 80 V120 H0Z"/>
+  </svg>
+</div>
+
 <!-- ============ SECTORES ============ -->
 <section class="sectors section--ice2" id="sectores" aria-labelledby="t-sec">
   <div class="container">
-    <p class="label" data-reveal><span>04</span> · A tu medida</p>
+    <p class="label" data-reveal><span>05</span> · A tu medida</p>
     <h2 id="t-sec" class="h2" data-reveal>Casa, comercio o empresa: el mismo cuidado.</h2>
     <div class="acc" id="acc" data-reveal>
 
@@ -434,7 +504,7 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
 <!-- ============ PROCESO ============ -->
 <section class="process" id="proceso" aria-labelledby="t-proc">
   <div class="container">
-    <p class="label label--dark" data-reveal><span>05</span> · Cómo trabajamos</p>
+    <p class="label label--dark" data-reveal><span>06</span> · Cómo trabajamos</p>
     <h2 id="t-proc" class="h2 h2--light" data-reveal>De tu mensaje a tu clima ideal, en 4 pasos.</h2>
   </div>
   <div class="proc-bar" id="procBar" aria-hidden="true"><i></i><b id="procBarRead">38°</b></div>
@@ -478,7 +548,7 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
 <!-- ============ AUTODIAGNÓSTICO ============ -->
 <section class="diag section--ice" id="diagnostico" aria-labelledby="t-diag">
   <div class="container">
-    <p class="label" data-reveal><span>06</span> · Autodiagnóstico</p>
+    <p class="label" data-reveal><span>07</span> · Autodiagnóstico</p>
     <h2 id="t-diag" class="h2" data-reveal>¿Tu aire te está pidiendo ayuda?</h2>
     <p class="lead" data-reveal>Toca lo que notas. Te decimos qué servicio conviene.</p>
     <div class="diag__grid" data-reveal>
@@ -511,7 +581,7 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
 <!-- ============ OPINIONES ============ -->
 <section class="reviews" id="opiniones" aria-labelledby="t-op">
   <div class="container">
-    <p class="label label--dark" data-reveal><span>07</span> · Opiniones</p>
+    <p class="label label--dark" data-reveal><span>08</span> · Opiniones</p>
     <h2 id="t-op" class="h2 h2--light" data-reveal>5.0 en Google. Y no lo decimos nosotros.</h2>
     <div class="rating" id="rating" data-reveal>
       <div class="rating__n">5.0</div>
@@ -551,12 +621,12 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
 <!-- ============ UBICACIÓN ============ -->
 <section class="where section--ice" id="ubicacion" aria-labelledby="t-ub">
   <div class="container">
-    <p class="label" data-reveal><span>08</span> · Visítanos</p>
+    <p class="label" data-reveal><span>09</span> · Visítanos</p>
     <h2 id="t-ub" class="h2" data-reveal>Estamos en Culiacán. Pasa o escríbenos.</h2>
     <div class="where__grid">
       <div class="where__card card-fx" data-reveal>
         <h3>Nuestra oficina</h3>
-        <address>Puente Viesgo 2725, 80301<br>Culiacán Rosales, Sinaloa</address>
+        <address>Puente Viesgo #2725, Col. Stanza Cantabria<br>80301 Culiacán Rosales, Sinaloa</address>
         <div class="where__btns">
           <a class="btn btn--primary btn--sm" href="https://maps.app.goo.gl/DnX9KYRxxRhs4g8M9?g_st=aw" target="_blank" rel="noopener">Cómo llegar</a>
           <a class="btn btn--outline btn--sm" href="tel:+526671897735">Llamar ahora</a>
@@ -577,8 +647,32 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
             <svg class="where__streets" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#B9C7DC" stroke-width="6" fill="none"><path d="M0 80h400M0 190h400M90 0v300M250 0v300M0 260L400 40"/></g><g stroke="#D3DEEC" stroke-width="3" fill="none"><path d="M0 130h400M170 0v300M330 0v300"/></g></svg>
             <iframe title="Mapa de AIR SERVICE GZST" src="https://maps.google.com/maps?q=24.8233724,-107.4605212&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
           </div>
-          <figure class="where__photo"><img src="assets/img/01-aabkmlefj0ungipdu6qm0xakv-prupk-oxpszq0z.jpg" alt="Fachada de la oficina de AIR SERVICE GZST en Puente Viesgo 2725, Culiacán, con el letrero de la marca" width="270" height="360" loading="lazy" decoding="async"></figure>
+          <figure class="where__photo"><img src="assets/img/01-aabkmlefj0ungipdu6qm0xakv-prupk-oxpszq0z.jpg" alt="Fachada de la oficina de AIR SERVICE GZST en Puente Viesgo #2725, Col. Stanza Cantabria, Culiacán, con el letrero de la marca" width="270" height="360" loading="lazy" decoding="async"></figure>
           <div class="where__pin" aria-hidden="true"><i></i><svg viewBox="0 0 32 44"><path d="M16 2C8 2 2 8 2 16c0 11 14 26 14 26s14-15 14-26C30 8 24 2 16 2z" fill="#E8333B"/><circle cx="16" cy="16" r="6" fill="#fff"/></svg></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="howto" id="como-llegar" data-reveal>
+      <figure class="vid vid--phone" data-video>
+        <div class="vid__frame">
+          <video class="vid__el" preload="none" playsinline width="480" height="848" poster="assets/video/como-llegar-oficina.jpg" aria-label="Video: cómo llegar a la oficina de AIR SERVICE GZST">
+            <source src="assets/video/como-llegar-oficina.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+          <button class="vid__play" type="button" aria-label="Reproducir video: cómo llegar a la oficina de AIR SERVICE GZST">
+            <span class="vid__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg></span>
+            <span class="vid__dur" aria-hidden="true">0:58</span>
+          </button>
+        </div>
+      </figure>
+      <div class="howto__copy">
+        <p class="label"><span>Video</span> · Cómo llegar</p>
+        <h3 class="howto__title">Te llevamos de la calle a nuestra puerta.</h3>
+        <p>Mira el recorrido en menos de un minuto: la ruta, nuestro letrero y la oficina por dentro. Así nos encuentras sin dar vueltas.</p>
+        <div class="where__btns">
+          <a class="btn btn--primary btn--sm" href="https://maps.app.goo.gl/DnX9KYRxxRhs4g8M9?g_st=aw" target="_blank" rel="noopener">Abrir en Google Maps</a>
+          <a class="btn btn--outline btn--sm" href="tel:+526671897735">Llamar ahora</a>
         </div>
       </div>
     </div>
@@ -589,7 +683,7 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
 <section class="contact" id="contacto" aria-labelledby="t-con">
   <div class="contact__aura" id="contactAura" aria-hidden="true"></div>
   <div class="container">
-    <p class="label label--dark" data-reveal><span>09</span> · Hablemos</p>
+    <p class="label label--dark" data-reveal><span>10</span> · Hablemos</p>
     <h2 id="t-con" class="h2 h2--light" data-reveal>Dinos cómo quieres sentirte. Nosotros ponemos el clima.</h2>
     <div class="contact__grid">
       <div class="tdial" data-reveal>
@@ -678,13 +772,13 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
     </div>
     <nav aria-label="Pie de página">
       <h3>Navegación</h3>
-      <a href="#servicios">Servicios</a><a href="#sectores">Sectores</a><a href="#proceso">Proceso</a><a href="#opiniones">Opiniones</a><a href="#ubicacion">Ubicación</a>
+      <a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#sectores">Sectores</a><a href="#proceso">Proceso</a><a href="#opiniones">Opiniones</a><a href="#ubicacion">Ubicación</a>
     </nav>
     <div>
       <h3>Contacto</h3>
       <a href="tel:+526671897735">667 189 7735</a>
       <a href="mailto:airservice.gzst@gmail.com">airservice.gzst@gmail.com</a>
-      <span>Puente Viesgo 2725, Culiacán Rosales, Sinaloa</span>
+      <span>Puente Viesgo #2725, Col. Stanza Cantabria, Culiacán Rosales, Sinaloa</span>
     </div>
     <div>
       <h3>Horarios</h3>
@@ -711,6 +805,18 @@ setTimeout(function(){ if(!window.__ready){ h.classList.add('no-anim'); } },6000
     <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3C9.4 3 4 8.4 4 15c0 2.3.7 4.6 1.9 6.5L4 29l7.7-1.9A12 12 0 0 0 16 28c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22c-1.9 0-3.7-.5-5.300-1.500l-.4-.2-4.100 1 1.100-4-.3-.4A9.900 9.900 0 0 1 6 15c0-5.500 4.500-10 10-10s10 4.500 10 10-4.500 10-10 10zm5.500-7.500c-.3-.2-1.800-.9-2.100-1-.3-.1-.5-.2-.7.200s-.8 1-1 1.200c-.2.200-.4.200-.7.100-.3-.2-1.300-.5-2.400-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2.100 3.200 5.100 4.500.7.300 1.300.5 1.700.6.700.2 1.400.2 1.900.1.600-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.1-.3-.2-.6-.4z"/></svg>
   </a>
 </div>
+
+<!-- Visor de fotos (galería de trabajos) -->
+<dialog class="lb" id="lb" aria-label="Galería de fotos de trabajos">
+  <p class="lb__count" id="lbCount" aria-live="polite"></p>
+  <button class="lb__x" type="button" aria-label="Cerrar galería"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb__nav lb__nav--prev" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="lb__nav lb__nav--next" type="button" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <figure class="lb__fig">
+    <img id="lbImg" alt="" decoding="async">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+</dialog>
 
 <script src="script.js" defer></script>
 <noscript><style>.loader{display:none!important}html.loading{overflow:auto!important}</style></noscript>

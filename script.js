@@ -813,6 +813,79 @@ const WHATSAPP_NUMBER = "526671897735";
     setTimeout(() => { tip.classList.add("is-show"); setTimeout(() => tip.classList.remove("is-show"), 5000); }, 6000);
   }
 
+  /* ==========================================================================
+     VIDEOS: se reproducen con un clic (con sonido) y solo suena uno a la vez
+     ========================================================================== */
+  (function videos() {
+    const figs = $$("[data-video]");
+    const vids = figs.map((f) => $("video", f));
+    figs.forEach((fig, i) => {
+      const v = vids[i], btn = $(".vid__play", fig);
+      if (!v || !btn) return;
+      btn.addEventListener("click", () => {
+        v.controls = true;
+        fig.classList.add("is-playing");
+        const p = v.play();
+        if (p && p.catch) p.catch(() => { fig.classList.remove("is-playing"); v.controls = false; });
+      });
+      v.addEventListener("play", () => {
+        vids.forEach((o) => { if (o && o !== v && !o.paused) o.pause(); });
+      });
+      v.addEventListener("ended", () => {
+        fig.classList.remove("is-playing");
+        v.controls = false;
+        v.load();                                   // vuelve a mostrar la portada
+      });
+    });
+  })();
+
+  /* ==========================================================================
+     GALERÍA: visor de fotos (flechas, teclado, deslizar y Esc)
+     ========================================================================== */
+  (function gallery() {
+    const dlg = $("#lb");
+    const btns = $$(".gal__btn");
+    if (!dlg || !btns.length || typeof dlg.showModal !== "function") return;  // sin soporte: las fotos siguen visibles
+    const img = $("#lbImg"), cap = $("#lbCap"), count = $("#lbCount");
+    let cur = 0, lastFocus = null, sx = null;
+
+    function show(i) {
+      cur = (i + btns.length) % btns.length;
+      const b = btns[cur];
+      img.src = b.dataset.full;
+      img.alt = $("img", b).alt;
+      cap.textContent = b.dataset.cap || "";
+      count.textContent = (cur + 1) + " / " + btns.length;
+      [cur + 1, cur - 1].forEach((k) => { new Image().src = btns[(k + btns.length) % btns.length].dataset.full; });  // precarga vecinas
+    }
+    function open(i) {
+      lastFocus = document.activeElement;
+      show(i);
+      dlg.showModal();
+      root.classList.add("lb-open");
+    }
+    btns.forEach((b, i) => b.addEventListener("click", () => open(i)));
+    $(".lb__x", dlg).addEventListener("click", () => dlg.close());
+    $(".lb__nav--prev", dlg).addEventListener("click", () => show(cur - 1));
+    $(".lb__nav--next", dlg).addEventListener("click", () => show(cur + 1));
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });          // clic en el fondo
+    dlg.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") show(cur + 1);
+      else if (e.key === "ArrowLeft") show(cur - 1);
+    });
+    dlg.addEventListener("pointerdown", (e) => { sx = e.clientX; });
+    dlg.addEventListener("pointerup", (e) => {
+      if (sx === null) return;
+      const dx = e.clientX - sx; sx = null;
+      if (Math.abs(dx) > 60) show(cur + (dx < 0 ? 1 : -1));                                // deslizar
+    });
+    dlg.addEventListener("close", () => {
+      root.classList.remove("lb-open");
+      img.removeAttribute("src");
+      if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    });
+  })();
+
   /* arranque final */
   request();
 })();
